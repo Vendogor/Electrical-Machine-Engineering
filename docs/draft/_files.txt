@@ -1,0 +1,12 @@
+abstract.md
+intro-termsheet.md
+introduction.md
+part-01-general_requirements.md
+part-02-stages.md
+part-03-modules.md
+part-04-arch.md
+part-05-theoretical-CV-VLA.md
+part-06-docs.md
+part-07-tools.md
+part-conclusion.md
+sources.md
