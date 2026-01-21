@@ -21,7 +21,7 @@ class PandocFormatter:
                 for filename in sorted(os.listdir(self.base_path)):
                     excl_match = None
                     if self.exclude: excl_match = re.match(pattern=self.exclude, string=filename, flags=re.IGNORECASE)
-                    if not excl_match and filename.endswith('.md'):
+                    if not excl_match and filename.lower().endswith('.md'):
                         self.match_md.append(filename)
                         file.write(filename + '\n')
                         # печатать команду для каждого MD файла
